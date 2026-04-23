@@ -15,9 +15,8 @@ The output is written to `target/dozerdb-plugin-<version>.jar`. Copy that JAR in
 
 ## Versioning
 
-- **Plugin version** (`<version>` in this `pom.xml`) is the release line of this artifact (e.g. `2026.04.1`). It does **not** have to match `dozerdb-core`: bumps often happen when `dozerdb-browser` (or policy) changes.
+- **Plugin version** (`<version>` in this `pom.xml`) is the release line of this artifact (e.g. `2026.04.1`).
 - **Dependency versions** are properties in `pom.xml`: `dozerdb-core.version` and `dozerdb-browser.version`. Align them with the `dozerdb-core` and `dozerdb-browser` builds you intend to ship.
-- Historically, some releases used a Neo4j-line scheme such as `5.26.22.0` / `5.26.22.1`; the current POM may use a calendar-style line instead—always take `pom.xml` as the source of truth.
 
 ## Java requirements
 
